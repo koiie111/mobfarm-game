@@ -91,7 +91,7 @@ jobs:
           sh docker/reset-test.sh
           make backup-check
           docker compose up -d web
-          curl --retry 8 --retry-connrefused --retry-delay 1 -fsS -o /dev/null "http://127.0.0.1:$WEB_PORT/"
+          curl --retry 8 --retry-all-errors --retry-delay 1 --max-time 5 -fsS -o /dev/null "http://127.0.0.1:$WEB_PORT/"
           sh docker/smoke.sh
           docker compose run --rm -e MIGRATED_ECONOMY_TEST=1 tools vendor/bin/phpunit --fail-on-skipped --log-junit tests/var/real.xml --filter 'CronRealSchemaTest|ForumRealSchemaTest|RealMigratedEconomyTest'
       - name: Проверить числовые миграции отдельно от общей базы
