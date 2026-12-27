@@ -72,7 +72,7 @@ jobs:
       - name: Поднять анонимный тестовый стенд
         run: docker compose --profile test up -d web-test && sh docker/reset-test.sh
       - name: Разрешить тестовому Apache сохранять загрузки
-        run: docker compose exec -T web-test chown www-data images/avatars images/icons
+        run: docker compose exec -T web-test chown www-data images/avatars images/icons images/smiles
       - name: Проверить версии web-test и tools
         run: |
           actual_web=$(docker compose exec -T web-test php -r 'echo PHP_MAJOR_VERSION.".".PHP_MINOR_VERSION;')
