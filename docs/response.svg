@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="256" viewBox="0 0 760 256" role="img" aria-labelledby="title desc">
+<title id="title">Время ответа при 50 одновременных игроках</title>
+<desc id="desc">Весь ответ — до 66,32 мс, после 37,52 мс. Работа PHP — до 62,27 мс, после 35,45 мс</desc>
+<rect x="0" y="0" width="760" height="256" rx="18" fill="#f5f8f4"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="25" y="36" font-size="23" font-weight="700" fill="#18392e" text-anchor="start">Время ответа при 50 одновременных игроках</text>
+<rect x="27" y="55" width="14" height="14" rx="4" fill="#78879a"/>
+<text x="50" y="68" font-size="17" font-weight="600" fill="#18392e" text-anchor="start">До</text>
+<rect x="100" y="55" width="14" height="14" rx="4" fill="#087852"/>
+<text x="123" y="68" font-size="17" font-weight="600" fill="#18392e" text-anchor="start">После</text>
+<text x="733" y="68" font-size="16" font-weight="600" fill="#516659" text-anchor="end">Снижение</text>
+<text x="25" y="115" font-size="19" font-weight="600" fill="#18392e" text-anchor="start">Весь ответ</text>
+<rect x="185" y="88" width="341.1" height="16" rx="3" fill="#78879a"/>
+<text x="535.1" y="102" font-size="17" font-weight="600" fill="#18392e" text-anchor="start">66,32 мс</text>
+<rect x="185" y="112" width="193" height="16" rx="3" fill="#087852"/>
+<text x="387" y="126" font-size="17" font-weight="600" fill="#18392e" text-anchor="start">37,52 мс</text>
+<text x="731" y="115" font-size="21" font-weight="700" fill="#087852" text-anchor="end">−43%</text>
+<text x="25" y="182" font-size="19" font-weight="600" fill="#18392e" text-anchor="start">Работа PHP</text>
+<rect x="25" y="143" width="710" height="1" rx="0" fill="#d7e2db"/>
+<rect x="185" y="155" width="320.2" height="16" rx="3" fill="#78879a"/>
+<text x="514.2" y="169" font-size="17" font-weight="600" fill="#18392e" text-anchor="start">62,27 мс</text>
+<rect x="185" y="179" width="182.3" height="16" rx="3" fill="#087852"/>
+<text x="376.3" y="193" font-size="17" font-weight="600" fill="#18392e" text-anchor="start">35,45 мс</text>
+<text x="731" y="182" font-size="21" font-weight="700" fill="#087852" text-anchor="end">−43%</text>
+<text x="25" y="241" font-size="15" font-weight="400" fill="#42594e" text-anchor="start">95% запросов уложились в указанное время. Медиана трёх запусков на стенде.</text>
+</g>
+</svg>

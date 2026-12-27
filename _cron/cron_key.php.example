@@ -1,0 +1,3 @@
+<?php 
+// Секрет для запуска cron по HTTP: ?k=<ключ>. Скопируйте в cron_key.php и задайте свой ключ.
+define('CRON_KEY', 'change_me');

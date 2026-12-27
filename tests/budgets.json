@@ -1,0 +1,19 @@
+{
+  "_comment": "Максимум SQL-запросов на страницу (ключ ник:маршрут). Начально = замер + 10%. Только уменьшать.",
+  "budgets": {
+    "t_mid:myfarm": 27,
+    "t_rich:myfarm": 24,
+    "t_mid:mytreefarm": 28,
+    "t_rich:mytreefarm": 25,
+    "t_mid:mypetfarm": 27,
+    "t_rich:mypetfarm": 24,
+    "t_mid:warehouse": 27,
+    "t_rich:warehouse": 24,
+    "t_mid:mycollective": 28,
+    "t_rich:mycollective": 25,
+    "t_mid:chat": 25,
+    "t_rich:chat": 22,
+    "t_mid:forum": 25,
+    "t_rich:forum": 22
+  }
+}

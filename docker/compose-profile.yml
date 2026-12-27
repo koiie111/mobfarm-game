@@ -1,0 +1,54 @@
+# Только отдельный compose-проект и анонимная kolhoz_test; нет опубликованных портов.
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: profile-test-only
+      MYSQL_ROOT_HOST: "%"
+      MYSQL_DATABASE: kolhoz_test
+      MYSQL_USER: kolhoz
+      MYSQL_PASSWORD: profile-test-only
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci", "--sql-mode=STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO"]
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  web-test:
+    image: ${PROFILE_WEB_IMAGE:-mobfarm-web}
+    environment:
+      DEBUG_PROFILE: "1"
+      DB_HOST: db
+      DB_NAME: kolhoz_test
+      DB_USER: kolhoz
+      DB_PASSWORD: profile-test-only
+      BASE_URL: http://localhost:8089
+    entrypoint: ["apache2-foreground"]
+    volumes:
+      - ${PROFILE_WORKTREE:?Укажите абсолютный путь к проекту}:/var/www/html:ro
+      - ${PROFILE_OVERLAY_DIR:?Укажите временный каталог}/index.php:/var/www/html/public/index.php:ro
+      - ${PROFILE_OVERLAY_DIR:?Укажите временный каталог}/db.php:/var/www/html/inc/db.php:ro
+      - ${PROFILE_OVERLAY_DIR:?Укажите временный каталог}/bootstrap.php:/var/www/html/inc/bootstrap.php:ro
+      - ${PROFILE_OVERLAY_DIR:?Укажите временный каталог}/dispatch.php:/var/www/html/inc/dispatch.php:ro
+    depends_on:
+      db:
+        condition: service_healthy
+  tools:
+    image: ${PROFILE_TOOLS_IMAGE:-mobfarm-tools}
+    working_dir: /app
+    entrypoint: ["php"]
+    environment:
+      DEBUG_PROFILE: "1"
+      DB_HOST: db
+      DB_NAME: kolhoz_test
+      DB_USER: kolhoz
+      DB_PASSWORD: profile-test-only
+      DB_ROOT_PASSWORD: profile-test-only
+      TEST_BASE_URL: http://web-test
+    volumes:
+      - ${PROFILE_WORKTREE:?Укажите абсолютный путь к проекту}:/app:ro
+      - ${PROFILE_VENDOR:?Укажите абсолютный путь к vendor}:/app/vendor:ro
+      - ${PROFILE_OVERLAY_DIR:?Укажите временный каталог}:/out
+    depends_on:
+      db:
+        condition: service_healthy

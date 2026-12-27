@@ -1,0 +1,18 @@
+# Только для чистой тестовой сборки. Обе службы видят одинаковые временные файлы.
+x-test-storage: &test-storage
+  - catalog_cache:/var/lib/mobfarm-test
+  - catalog_fish:/var/www/html/images/fish
+  - catalog_gifts:/var/www/html/images/gifts
+  - catalog_smiles:/var/www/html/images/smiles
+
+services:
+  web-test:
+    volumes: *test-storage
+  tools:
+    volumes: *test-storage
+
+volumes:
+  catalog_cache:
+  catalog_fish:
+  catalog_gifts:
+  catalog_smiles:

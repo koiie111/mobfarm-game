@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HTTP-тесты (F-05): make test; тесты известных багов — @group known-bug (make test-bugs) -->
+<phpunit bootstrap="tests/bootstrap.php" colors="true" failOnEmptyTestSuite="false" cacheDirectory="/tmp/phpunit-cache">
+    <testsuites>
+        <testsuite name="default">
+            <directory>tests/Http</directory>
+            <directory>tests/Unit</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>

@@ -1,0 +1,70 @@
+# Секреты и локальные конфиги
+inc/config.local.php
+_cron/cron_key.php
+htaccess.local.txt
+.htaccess
+session.txt
+
+# Дампы и архивы
+*.sql
+!tests/fixtures/seed.sql
+!tests/fixtures/users.sql
+!migrations/*.sql
+*.dump
+*.sql.gz
+*.zip
+*.rar
+Thumbs.db
+*.log
+.DS_Store
+
+# composer (только dev-инструменты)
+vendor/
+
+# Письма, перехваченные в dev/test (SEC-03)
+tests/var/
+
+# Бэкапы (OPS-03)
+backups/
+ops/backup.env
+
+# Локальные результаты проверки совместимости и кэш Python
+/reports/phpcompat.txt
+__pycache__/
+
+# Пакет первой установки и локальные файлы мастера
+/dist/
+/installer/key.txt
+/installer/state.json
+/installer/installed
+/installer/base.sql
+/installer/state.tmp
+/inc/.install-*.php
+
+# Локальные инструкции и рабочие записи
+/AGENTS.md
+/CLAUDE.md
+/docs/plans/
+/reports/*.md
+
+# Пользовательские загрузки и локальные настройки
+/images/avatars/*
+/images/photos/*
+/images/photo/*
+/images/foto/*
+/images/ava_pet/*
+/images/PetPhoto/*
+/images/petphoto/*
+/images/kollxoz/*
+/images/icons/[0-9]*.png
+!/images/icons/[0-9][0-9]_.png
+!/images/icons/[12]y.png
+/images/icons/[0-9]*.jpg
+/images/icons/[0-9]*.jpeg
+/images/icons/[0-9]*.gif
+/images/icons/[0-9]*.webp
+.env
+.env.*
+*.tar
+*.tar.gz
+!/images/avatars/.gitkeep

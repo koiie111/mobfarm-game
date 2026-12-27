@@ -1,0 +1,2643 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Variable \$hp_ps might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: _cron/g1.php
+
+		-
+			message: '#^Variable \$irregate_act_m might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: _cron/g1.php
+
+		-
+			message: '#^Variable \$irregate_act_mnp might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: _cron/g1.php
+
+		-
+			message: '#^Variable \$mc_hp_ps might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: _cron/g1.php
+
+
+
+		-
+			message: '#^Variable \$hp_ps might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: _cron/g2.php
+
+		-
+			message: '#^Variable \$irregate_act_m might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: _cron/g2.php
+
+		-
+			message: '#^Variable \$irregate_act_mnp might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: _cron/g2.php
+
+		-
+			message: '#^Variable \$mc_hp_ps might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: _cron/g2.php
+
+
+
+
+
+
+		-
+			message: '#^Variable \$hp_ps might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: _cron/g3.php
+
+		-
+			message: '#^Variable \$irregate_act_m might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: _cron/g3.php
+
+		-
+			message: '#^Variable \$irregate_act_mnp might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: _cron/g3.php
+
+		-
+			message: '#^Variable \$mc_hp_ps might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: _cron/g3.php
+
+
+
+
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/AvatarUpload.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/Pet/PetPhoto.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/Pet/PetZags.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 10
+			path: inc/Pet/PetZags.php
+
+		-
+			message: '#^Variable \$num might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/Pet/PetZags.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/Pet/PetZags.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/Pet/RatingPet.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/Pet/RatingPet.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 17
+			path: inc/Pet/ShopPet.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 17
+			path: inc/Pet/SmenaPet.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 10
+			path: inc/admin.collectives.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/admin.collectives.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.collectives.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 15
+			path: inc/admin.fish.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.fish.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.fish.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 24
+			path: inc/admin.gifts.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.gifts.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 8
+			path: inc/admin.gifts.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 11
+			path: inc/admin.gos.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/admin.gos.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.gos.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/admin.gos.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/admin.iconupload.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 11
+			path: inc/admin.levels.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/admin.levels.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.levels.php
+
+		-
+			message: '#^Variable \$adminka might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/admin.list.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/admin.obyv.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 15
+			path: inc/admin.pets.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.pets.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.pets.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 15
+			path: inc/admin.plants.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.plants.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.plants.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 15
+			path: inc/admin.recipes.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.recipes.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.recipes.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 15
+			path: inc/admin.soils.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.soils.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.soils.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 11
+			path: inc/admin.spam.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/admin.spam.php
+
+		-
+			message: '#^Variable \$gold might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/admin.spam.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.spam.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/admin.spam.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 7
+			path: inc/admin.spam_log.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/admin.spam_log.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.spam_log.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 15
+			path: inc/admin.trees.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.trees.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.trees.php
+
+		-
+			message: '#^Variable \$admin might not be defined\.$#'
+			identifier: variable.undefined
+			count: 9
+			path: inc/admin.users.php
+
+		-
+			message: '#^Variable \$admin_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/admin.users.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 7
+			path: inc/admin.users.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/admin.users.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/admin_listmes.php
+
+		-
+			message: '#^Variable \$cc might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/admin_mod.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/admin_mod.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/anketa.php
+
+		-
+			message: '#^Path in include_once\(\) "inc/abilities\.php" is not a file or it does not exist\.$#'
+			identifier: includeOnce.fileNotFound
+			count: 1
+			path: inc/arena.php
+
+		-
+			message: '#^Path in include_once\(\) "inc/bitva\.php" is not a file or it does not exist\.$#'
+			identifier: includeOnce.fileNotFound
+			count: 1
+			path: inc/arena.php
+
+		-
+			message: '#^Variable \$conf might not be defined\.$#'
+			identifier: variable.undefined
+			count: 11
+			path: inc/arena.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 20
+			path: inc/arena.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/arena.php
+
+		-
+			message: '#^Variable \$gos might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/arena/add_boy.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 14
+			path: inc/arena/add_boy.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/arena/add_boy.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 7
+			path: inc/arena/battle.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/arena/battle.php
+
+		-
+			message: '#^Variable \$gos might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/arena/boy_user.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/arena/boy_user.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/arena/boy_user.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/arena/buy_plant.php
+
+		-
+			message: '#^File ends with a trailing whitespace\. This may cause problems when running the code in the web browser\. Remove the closing \?\> mark or remove the whitespace\.$#'
+			identifier: whitespace.fileEnd
+			count: 1
+			path: inc/arena/go_boy.php
+
+		-
+			message: '#^Variable \$msg might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/arena/go_boy.php
+
+		-
+			message: '#^Variable \$ref might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/arena/go_boy.php
+
+		-
+			message: '#^Variable \$uron might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/arena/go_boy.php
+
+		-
+			message: '#^Variable \$gos might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/arena/index.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/arena/index.php
+
+		-
+			message: '#^Function new_str not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: inc/arena_list.php
+
+		-
+			message: '#^Function require_header not found\.$#'
+			identifier: function.notFound
+			count: 2
+			path: inc/arena_list.php
+
+		-
+			message: '#^Variable \$exp might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/arena_list.php
+
+		-
+			message: '#^Variable \$fruts might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/arena_list.php
+
+		-
+			message: '#^Variable \$fruts_kol might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/arena_list.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 23
+			path: inc/arena_list.php
+
+		-
+			message: '#^Variable \$msg might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/arena_list.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/arena_list.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/arena_list.php
+
+		-
+			message: '#^Variable \$conf might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/arena_list_ataka.php
+
+		-
+			message: '#^Variable \$exp_kk might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/arena_list_ataka.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 29
+			path: inc/arena_list_ataka.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/arena_list_ataka.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 10
+			path: inc/bans.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 9
+			path: inc/bans.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/blacklist.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 7
+			path: inc/bonus.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/bonus.php
+
+		-
+			message: '#^Variable \$cena might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/buildings.php
+
+		-
+			message: '#^Variable \$ct might not be defined\.$#'
+			identifier: variable.undefined
+			count: 111
+			path: inc/buildings.php
+
+		-
+			message: '#^Variable \$mcu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 14
+			path: inc/buildings.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/buy_animal.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/buy_animal.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/buy_animal_all.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/buy_animal_all.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/buy_plant.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/buy_plant2.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/buy_tree.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/buy_tree.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/buy_tree_all.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/buy_tree_all.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/catchfish.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/catchfish.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/catchfish.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/center.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 26
+			path: inc/chat.php
+
+		-
+			message: '#^Variable \$otvu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/chat.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/chat.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/chat.php
+
+		-
+			message: '#^Variable \$us_ban might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/chat.php
+
+		-
+			message: '#^Variable \$chat might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/club.php
+
+		-
+			message: '#^Variable \$ct might not be defined\.$#'
+			identifier: variable.undefined
+			count: 61
+			path: inc/club.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 8
+			path: inc/club.php
+
+		-
+			message: '#^Variable \$mc might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/club.php
+
+		-
+			message: '#^Variable \$otvetu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/club.php
+
+		-
+			message: '#^Variable \$otvu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/club.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 8
+			path: inc/club.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 8
+			path: inc/club.php
+
+		-
+			message: '#^Variable \$ct might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/collective.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/collective.php
+
+		-
+			message: '#^Variable \$mcu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 9
+			path: inc/collective.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/collective.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/collective_create.php
+
+		-
+			message: '#^Variable \$mc might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/collective_enlarge.php
+
+		-
+			message: '#^Variable \$mcu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/collective_enlarge.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/collectives.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 30
+			path: inc/communication.php
+
+		-
+			message: '#^Variable \$anku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/communication.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 23
+			path: inc/communication.php
+
+		-
+			message: '#^Variable \$comp might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/comp.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/comp.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/comp_page.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/comp_page.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/comphistory.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/converter.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/conveyor.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/conveyor.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/conveyor.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/conveyor2.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/conveyor2.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/conveyor2.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/count_cash.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/cultivators.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/cultivators.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/cultivators.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/cultivators2.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/cultivators2.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/cultivators2.php
+
+		-
+			message: '#^Variable \$sot_db_host might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/db_connect.php
+
+		-
+			message: '#^Variable \$sot_db_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/db_connect.php
+
+		-
+			message: '#^Variable \$sot_db_password might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/db_connect.php
+
+		-
+			message: '#^Variable \$sot_db_user_name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/db_connect.php
+
+		-
+			message: '#^Variable \$anku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/dostig.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 51
+			path: inc/dostig2.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/elysium/elysium.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/elysium/location_one.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/elysium/location_two.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_cultivators.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/f_cultivators.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_cultivators.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_harvester.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/f_harvester.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_harvester.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_irregate.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/f_irregate.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_irregate.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_myfarm.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_seeder.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/f_seeder.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_seeder.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_soiler.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/f_soiler.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/f_soiler.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/f_warehouse.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 22
+			path: inc/farm.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/farm.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/fishs.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/fishs.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/flowerbed.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/flowerbed.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/flowerbed.php
+
+		-
+			message: '#^Variable \$count_max might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/flowerbed_ct.php
+
+		-
+			message: '#^Variable \$count_rubies might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/flowerbed_ct.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/food.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/food_all.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/fooder.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/fooder.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/fooder.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/fooder2.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/fooder2.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/fooder2.php
+
+
+
+
+
+
+		-
+			message: '#^Variable \$for_net might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/forum.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 8
+			path: inc/forum.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/forum.php
+
+		-
+			message: '#^Variable \$us_ban might not be defined\.$#'
+			identifier: variable.undefined
+			count: 8
+			path: inc/forum.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/friends.php
+
+
+		-
+			message: '#^Variable \$pref might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/functions.php
+
+		-
+			message: '#^Variable \$name might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/gardener.php
+
+		-
+			message: '#^Variable \$forum might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/golos.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/golos.php
+
+		-
+			message: '#^Variable \$var3 in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.variable
+			count: 1
+			path: inc/golos.php
+
+		-
+			message: '#^Variable \$var4 in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.variable
+			count: 1
+			path: inc/golos.php
+
+		-
+			message: '#^Variable \$var5 in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.variable
+			count: 1
+			path: inc/golos.php
+
+		-
+			message: '#^Variable \$goss might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/gos.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/gos.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/gos_start.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/goshistory.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/ha.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/ha.php
+
+		-
+			message: '#^Variable \$img might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/hangar.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/hangar.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/hangar.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/harvester.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/harvester.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/harvester.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/harvester2.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/harvester2.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/harvester2.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/heli.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/heli.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 23
+			path: inc/history.php
+
+		-
+			message: '#^Variable \$au might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/history.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/history.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/history_ct.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/hp.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/hp.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/hr.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/hr.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/hs.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/hw.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/hw.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/hydropinics.php
+
+		-
+			message: '#^Variable \$pref might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/iconka.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/irregate.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/irregate.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/irregate.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/jalob.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/jalob.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/jurnal/jurnal.php
+
+		-
+			message: '#^Variable \$mc might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/jurnal/jurnal.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/jurnal/jurnal.php
+
+		-
+			message: '#^Variable \$pm might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/kot.php
+
+		-
+			message: '#^Variable \$pr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/kot.php
+
+		-
+			message: '#^Variable \$rat might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/kot.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/kot.php
+
+		-
+			message: '#^Variable \$timee might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/kot.php
+
+		-
+			message: '#^Variable \$pet might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/lottery.php
+
+		-
+			message: '#^Variable \$random might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/lottery.php
+
+		-
+			message: '#^Variable \$rat might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/lottery.php
+
+		-
+			message: '#^Variable \$anku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mail.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 25
+			path: inc/mail.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/mail.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/mail.php
+
+		-
+			message: '#^Variable \$historyu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mail_al.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 8
+			path: inc/mail_al.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/mail_al.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mail_al.php
+
+		-
+			message: '#^Variable \$ct might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/mailing_ct.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/mailing_ct.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mailing_ct.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/mailr.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/mailr.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/market.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/bomb.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/bomb_all.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/bomb_all.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/mine/change_mine.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/mine/change_mine.php
+
+		-
+			message: '#^Variable \$cultivator2_act might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/change_mine_all.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/mine/change_mine_all.php
+
+		-
+			message: '#^Variable \$rat_school_act might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/change_mine_all.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/mine/change_mine_all.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/mine/clean_mine.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/clean_mine.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/mine/hat_work.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/mine/hat_work.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/hat_work.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/magnet.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/magnet.php
+
+		-
+			message: '#^Variable \$gos might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/magnet_all.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/magnet_all.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/magnet_all.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mine/mymine.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/money.php
+
+		-
+			message: '#^Variable \$vet_ps_m might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/money.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/money_all.php
+
+		-
+			message: '#^Variable \$vet_ps_m might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/money_all.php
+
+		-
+			message: '#^Variable \$ct might not be defined\.$#'
+			identifier: variable.undefined
+			count: 7
+			path: inc/mr_rat_ct.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/mr_rat_ct.php
+
+		-
+			message: '#^Variable \$gos might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mycellar.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mycellar.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/mycollective.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/mycollective.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/myfarm.php
+
+		-
+			message: '#^Variable \$ct might not be defined\.$#'
+			identifier: variable.undefined
+			count: 10
+			path: inc/nalog.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/nalog.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/next_level.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/obyv.php
+
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/online.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/out.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/oxota/index.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/oxota/lock.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/oxota/prod_zver.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/oxota/top.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/oxota/xran.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/p_mail.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/perevod.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/perevod2.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/perevod3.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/perevod4.php
+
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/petfarm.php
+
+		-
+			message: '#^Variable \$vet_ps_m might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/petfarm.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/podarok.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 8
+			path: inc/presents.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/presents.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/q_animals.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/quest.php
+
+		-
+			message: '#^Variable \$ct might not be defined\.$#'
+			identifier: variable.undefined
+			count: 9
+			path: inc/rat_ct.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/rat_ct.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/rating.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/rating.php
+
+		-
+			message: '#^Variable \$au might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/sadovn.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/sadovn.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/sadovnik.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/sadovnik.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/scarecrow.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/seeder.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/seeder.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/seeder.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/seeder2.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/seeder2.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/seeder2.php
+
+		-
+			message: '#^Variable \$mcu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/selsovet.php
+
+		-
+			message: '#^Variable \$otvetu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/selsovet.php
+
+		-
+			message: '#^Variable \$otvu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/selsovet.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 7
+			path: inc/selsovet.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/selsovet.php
+
+		-
+			message: '#^Variable \$us_ban might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/selsovet.php
+
+		-
+			message: '#^Function msg not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: inc/send.php
+
+		-
+			message: '#^Function translit not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: inc/send.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/send.php
+
+		-
+			message: '#^Variable \$user might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/send.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 21
+			path: inc/settings.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: inc/shop.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 10
+			path: inc/smiles.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/soiler.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/soiler.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/soiler.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/sponder.php
+
+		-
+			message: '#^Variable \$lkn might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/sponder.php
+
+		-
+			message: '#^Variable \$lr might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/sponder.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/start.php
+
+		-
+			message: '#^Variable \$mc might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/station_act.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/storage.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/storage3.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/support.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/support.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/t_animals.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/t_money.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/t_money_all.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/technics.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 36
+			path: inc/texnika.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/tikets.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 8
+			path: inc/tikets.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/tikets.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/tr.php
+
+		-
+			message: '#^Variable \$set might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/tr.php
+
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/treefarm.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/trofim.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/trofimm.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/trofimm.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 13
+			path: inc/uc.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/uc.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/uc.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 15
+			path: inc/uf.php
+
+		-
+			message: '#^Variable \$au might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/uf.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/uf.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/uf.php
+
+		-
+			message: '#^Function km not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: inc/uhead.php
+
+		-
+			message: '#^Function mon not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: inc/uhead.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 29
+			path: inc/uhead.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/uhead.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 16
+			path: inc/uo.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/uo.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/uo.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 12
+			path: inc/upf.php
+
+		-
+			message: '#^Variable \$au might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/upf.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/upf.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/upf.php
+
+		-
+			message: '#^Variable \$img might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/user.php
+
+		-
+			message: '#^Variable \$mc in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.variable
+			count: 1
+			path: inc/user.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 9
+			path: inc/user.php
+
+		-
+			message: '#^Variable \$ank might not be defined\.$#'
+			identifier: variable.undefined
+			count: 8
+			path: inc/uw.php
+
+		-
+			message: '#^Variable \$au might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/uw.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 3
+			path: inc/uw.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/uw.php
+
+		-
+			message: '#^Variable \$mc might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/vert1.php
+
+		-
+			message: '#^Variable \$mcu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/vert1.php
+
+		-
+			message: '#^Variable \$mc might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/vert2.php
+
+		-
+			message: '#^Variable \$mcu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/vert2.php
+
+		-
+			message: '#^Variable \$mc might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/vert3.php
+
+		-
+			message: '#^Variable \$mcu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/vert3.php
+
+		-
+			message: '#^Variable \$mc might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/vert4.php
+
+		-
+			message: '#^Variable \$mcu might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/vert4.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: inc/vetriak.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: inc/vin.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/warehouse.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/workmans.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/workmans.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: inc/ydob.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: inc/ydob_all.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: public/index.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: zags/index.php
+
+		-
+			message: '#^Variable \$ku might not be defined\.$#'
+			identifier: variable.undefined
+			count: 18
+			path: zags/zags.php
+
+		-
+			message: '#^Variable \$time might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: zags/zags.php

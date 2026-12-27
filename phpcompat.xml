@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<ruleset name="Совместимость PHP 8.3–8.5">
+    <description>Проверка совместимости исполняемого PHP-кода.</description>
+    <config name="testVersion" value="8.3-8.5"/>
+    <rule ref="PHPCompatibility"/>
+    <!-- Эти файлы не разбирает php -l: список соответствует docker/lint-known-broken.txt. -->
+    <!-- Это форматные замечания PHPCS, а не проверки совместимости PHP. -->
+    <rule ref="Internal.LineEndings.Mixed"><severity>0</severity></rule>
+    <!-- Проверенные HTML-включения и текстовая заметка; неизвестные файлы проверяются. -->
+    <rule ref="Internal.NoCodeFound">
+        <exclude-pattern>*/inc/rules.php</exclude-pattern>
+        <exclude-pattern>*/inc/vin_info.php</exclude-pattern>
+        <exclude-pattern>*/inc/vv.php</exclude-pattern>
+    </rule>
+    <!-- В _log() аргумент $args только читается до debug_backtrace(). -->
+    <rule ref="PHPCompatibility.FunctionUse.ArgumentFunctionsReportCurrentValue.NeedsInspection">
+        <exclude-pattern>*/inc/chrome.php</exclude-pattern>
+    </rule>
+</ruleset>

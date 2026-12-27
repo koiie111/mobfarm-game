@@ -1,0 +1,2 @@
+# DB-06.02: пример, не устанавливается автоматически. Настройка — docs/ops/collective-archive.md.
+0 3 * * * /absolute/path/to/mobfarm/ops/run-collective-archive.sh /etc/mobfarm/db06.env

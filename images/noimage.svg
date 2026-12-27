@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Изображение недоступно">
+  <rect x="2" y="2" width="44" height="44" rx="4" fill="#eee" stroke="#888"/>
+  <circle cx="16" cy="15" r="4" fill="#aaa"/>
+  <path d="M7 38l11-12 7 7 5-5 11 10z" fill="#aaa"/>
+</svg>

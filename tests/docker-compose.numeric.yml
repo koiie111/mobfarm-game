@@ -1,0 +1,49 @@
+# Isolated anonymous MySQL; no published ports, dump mounts, or persistent volume.
+services:
+  db:
+    image: mysql:8.0
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci --sql-mode=STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO
+    environment:
+      MYSQL_ROOT_PASSWORD: numeric-test
+      MYSQL_ROOT_HOST: '%'
+      MYSQL_DATABASE: kolhoz_test
+    tmpfs:
+      - /var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -pnumeric-test --silent"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+  web-test:
+    volumes:
+      - ..:/var/www/html
+    build:
+      context: ..
+    environment:
+      DB_HOST: db
+      DB_USER: root
+      DB_PASSWORD: numeric-test
+      DB_NAME: kolhoz_test
+      BASE_URL: ${TEST_PUBLIC_BASE_URL:-http://localhost:8089}
+    depends_on:
+      db:
+        condition: service_healthy
+  tools:
+    build:
+      context: ..
+      target: tools
+    entrypoint: []
+    working_dir: /var/www/html
+    environment:
+      DB_HOST: db
+      DB_USER: root
+      DB_PASSWORD: numeric-test
+      DB_NAME: kolhoz_test
+      TEST_BASE_URL: http://web-test
+      MIGRATION_NUMERIC_TEST_ISOLATED: '1'
+    volumes:
+      - ..:/var/www/html
+      - ${NUMERIC_TEST_VENDOR:-../vendor}:/tmp/vendor:ro
+    depends_on:
+      db:
+        condition: service_healthy

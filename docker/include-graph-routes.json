@@ -1,0 +1,20 @@
+[
+  "inc/admin.pets.php",
+  "inc/admin.plants.php",
+  "inc/admin.fish.php",
+  "inc/admin.trees.php",
+  "inc/admin.recipes.php",
+  "inc/admin.soils.php",
+  "inc/admin.users.php",
+  "inc/admin.collectives.php",
+  "inc/admin.levels.php",
+  "inc/admin.gifts.php",
+  "inc/admin.obyv.php",
+  "inc/admin.gos.php",
+  "inc/admin.podarok.php",
+  "inc/admin.iconupload.php",
+  "inc/admin.spam.php",
+  "inc/admin.spam_log.php",
+  "inc/admin.setting.php",
+  "inc/admin.cleaner.php"
+]

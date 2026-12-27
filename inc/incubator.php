@@ -1,0 +1,42 @@
+<?php
+if (!isset($ku, $lr, $lkn) || !is_array($ku) || !isset($ku['incubator'])) { http_response_code(404); return; }
+?>
+<div class="event"><h1>Инкубатор</h1></div>
+<div class="content">
+<div class="content block">
+<div>
+<span class="epic">Инкубатор</span>
+- система автоматического разведения рыб, благодаря св-ам инкубатора, икра рыб растет в объеме, увеличивая при этом рождаемость. Активизируется, когда пруды пусты.
+<div style="clear:both"></div>
+<h3>Эффект</h3>
+<div class="title">
+<div>
+Каждый уровень Инкубатора увеличивает получаемый опыт за выращивание на 10%.
+</div>
+<ul>
+</ul>
+</div>
+</div>
+<div style="clear:both;"></div>
+<div class="pt">
+<?php 
+if($ku['incubator']==0)
+{
+echo "<span><img width='16' height='16' src='images/icons/tick.png' alt='o'> <a href='?shop=incubator&level'><span>Купить</span></a> (<span>цена</span>: <span><img width='16' height='16' src='images/icons/ruby.png' alt='o'> <span class='title'>$lr</span></span>)</span>";
+}
+else
+{
+echo "Текущий уровень: <span class='title'>$ku[incubator]</span> /<span>12</span><br/>";
+if($lkn<12)echo "</div><div><a href='?shop=incubator&level'>Повысить уровень</a> <span class='minor'>(цена <span><img width='16' height='16' src='images/icons/ruby.png' alt='o'> <span
+class='title'>$lr</span></span>)</span>";
+}
+?>
+</div>
+<div class="pt">
+<img width="16" height="16" src="images/icons/cart.png" alt="o">
+<a href="?shop">В магазин</a>
+</div>
+</div>
+<?php 
+include_once 'inc/foot.php';
+?>

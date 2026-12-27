@@ -1,0 +1,17 @@
+# PHP-06: общий уровень 3; inc/lib и inc/tick отдельно проходят уровень 6 без baseline.
+# Правило: baseline только уменьшается.
+includes:
+    - phpstan-baseline.neon
+parameters:
+    level: 3
+    paths:
+        - public/index.php
+        - installer
+        - inc
+        - _cron
+        - zags
+    excludePaths:
+        - vendor
+    bootstrapFiles:
+        - tests/phpstan-bootstrap.php
+    # файлы из docker/lint-known-broken.txt не парсятся (CLN-01)

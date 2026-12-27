@@ -1,0 +1,30 @@
+<?php
+if (!isset($ku) || !is_array($ku) || !isset($ku['id']) || (int)$ku['id']<1) { http_response_code(403); return; }
+if (!isset($ank) || !is_array($ank) || !isset($ank['id']) || (int)$ank['id']<1) { http_response_code(404); return; }
+require_once 'inc/lib/transfer.php';
+require_once 'inc/lib/action_token.php';
+if(isset($_POST['ok']) && $_POST['mdp']==$ku['mdp'] && intval($_POST['sum'])>0 && $ank['id']!=$ku['id'])
+{
+$summ=intval($_POST['sum']);
+$keysTransferToken=$_POST['once'] ?? null;
+$keysTransferTransferred=transfer_currency($ku, $ank, 'zkl', $summ, (int)$time,
+    static fn(): bool => action_token_consume_tx((int)$ku['id'], 'transfer:zkl:'.(int)$ank['id'], $keysTransferToken));
+if (http_response_code() === 409) exit;
+if ($keysTransferTransferred) {
+msg_game("Передача успешно завершена");
+} else {
+wallet_refresh($ku);
+no_zkl(max(0, $summ-$ku['zkl']));
+}
+}
+
+echo "<div class='event'><h1>Передача Ключей</h1></div>";
+echo "<div class='content'>";
+echo "<div class='content block'>";
+$keysTransferActionToken=action_token_issue((int)$ku['id'], 'transfer:zkl:'.(int)$ank['id']);
+echo "Введите количество ключей:</span><br/><form method='post'>".csrf_field()."<input type='hidden' name='once' value='$keysTransferActionToken'>";
+echo "<input type='text' name='sum' value=''><input type='hidden' name='mdp' value='$ku[mdp]'><br/>";
+echo "<input type='submit' name='ok' value='Передать'>";
+echo "</form></div>";
+include_once 'inc/foot.php';
+?>

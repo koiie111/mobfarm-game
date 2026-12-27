@@ -1,0 +1,23 @@
+<?php
+// Пример для этой установки. Скопируйте в config.local.php, впишите свои значения;
+// настоящий файл не добавляют в git. Переменные окружения имеют приоритет.
+$sot_db_host = 'DB_HOST_PLACEHOLDER';
+$sot_db_user_name = 'DB_USER_PLACEHOLDER';
+$sot_db_password = 'DB_PASSWORD_PLACEHOLDER';
+$sot_db_name = 'DB_NAME_PLACEHOLDER';
+// Доверенный URL установки для ссылок в письмах. Пустое значение отключает их генерацию.
+$sot_base_url = ''; // пример формата: https://example.invalid/game
+
+$app_config = [
+    // Пустое значение сохраняет date.timezone в php.ini (Docker: Europe/Moscow).
+    'APP_TIMEZONE' => '',
+    'APP_DEBUG' => false, 'DEBUG_SQL' => false, 'DEBUG_PROFILE' => false,
+    'MAIL_RETENTION_DAYS' => 365,
+    'WORKER_TICK_INTERVAL' => 1,
+    // Общий закрытый каталог вне сайта, одинаковый effective UID веба и CLI.
+    'CATALOG_CACHE_DIR' => '', 'CATALOG_INSTALLATION' => '',
+    'LOGIN_WINDOW' => 600, 'LOGIN_MAX_PER_IP' => 10, 'LOGIN_MAX_PER_NICK' => 5, 'LOGIN_KEEP' => 86400,
+    'GIFT_RATE_LIMIT' => 5, 'GIFT_RATE_WINDOW_SECONDS' => 60,
+    'GIFT_MESSAGE_MAX_CHARS' => 512, 'BROADCAST_MESSAGE_MAX_CHARS' => 1024,
+    'FEATURE_PAYMENT' => false, 'FEATURE_ACTIONS' => false,
+];

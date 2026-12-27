@@ -1,0 +1,25 @@
+# Используется только отдельным compose-проектом для анонимной тестовой БД.
+services:
+  db:
+    # Тесты отката создают временные триггеры в изолированной kolhoz_test.
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci --sql-mode=STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO --log-bin-trust-function-creators=1
+  web-test:
+    build:
+      args:
+        PHP_VERSION: ${PHP_VERSION:-8.3}
+    environment:
+      PHP_LOG_ALL: "1"
+    volumes:
+      - test_php_logs:/var/log/php
+  tools:
+    build:
+      args:
+        PHP_VERSION: ${PHP_VERSION:-8.3}
+    environment:
+      DB_NAME: kolhoz_test
+      PHP_TEST_ERROR_LOG: /tmp/php-test-logs/error.log
+    volumes:
+      - test_php_logs:/tmp/php-test-logs:ro
+
+volumes:
+  test_php_logs:

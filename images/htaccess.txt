@@ -1,0 +1,9 @@
+# В каталогах загружаемых изображений PHP не выполняется.
+Options -ExecCGI
+RemoveHandler .php .phtml .phar .phps .phpl
+<FilesMatch "\.ph(p[0-9]?|tml|ar|ps|pl)$">
+Require all denied
+</FilesMatch>
+<IfModule mod_php.c>
+php_flag engine off
+</IfModule>

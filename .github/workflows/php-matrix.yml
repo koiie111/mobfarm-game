@@ -1,0 +1,123 @@
+name: Проверка версий PHP
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-stan:
+    name: PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - php: '8.3'
+            service: tools
+          - php: '8.4'
+            service: tools-84
+          - php: '8.5'
+            service: tools-85
+    steps:
+      - uses: actions/checkout@v4
+      - name: Установить dev-зависимости
+        run: docker compose run --rm --no-deps ${{ matrix.service }} composer install --no-interaction --prefer-dist
+      - name: Проверить синтаксис
+        run: docker compose run --rm --no-deps ${{ matrix.service }} sh docker/lint.sh
+      - name: Проверить PHPStan
+        run: |
+          cp _cron/cron_key.php.example _cron/cron_key.php
+          trap 'rm -f _cron/cron_key.php' EXIT
+          docker compose run --rm --no-deps ${{ matrix.service }} vendor/bin/phpstan analyse --no-progress
+
+  phpcompat:
+    name: PHPCompatibility 8.3–8.5
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Установить dev-зависимости
+        run: docker compose run --rm --no-deps tools composer install --no-interaction --prefer-dist
+      - name: Сформировать отчёт
+        run: make phpcompat
+      - name: Сохранить отчёт
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phpcompat
+          path: reports/phpcompat.txt
+          if-no-files-found: warn
+
+  http-tests:
+    name: HTTP и бюджеты PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.3', '8.4', '8.5']
+    env:
+      COMPOSE_PROJECT_NAME: mobfarm_php_matrix
+      COMPOSE_FILE: docker-compose.yml:docker/compose-php-matrix.yml
+      PHP_VERSION: ${{ matrix.php }}
+      DB_NAME: kolhoz_test
+      WEB_TEST_PORT: '18089'
+      DB_PORT: '13307'
+      WEB_PORT: '18088'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Установить dev-зависимости
+        run: docker compose run --rm --no-deps tools composer install --no-interaction --prefer-dist
+      - name: Поднять анонимный тестовый стенд
+        run: docker compose --profile test up -d web-test && sh docker/reset-test.sh
+      - name: Разрешить тестовому Apache сохранять загрузки
+        run: docker compose exec -T web-test chown www-data images/avatars images/icons
+      - name: Проверить версии web-test и tools
+        run: |
+          actual_web=$(docker compose exec -T web-test php -r 'echo PHP_MAJOR_VERSION.".".PHP_MINOR_VERSION;')
+          actual_tools=$(docker compose run --rm --no-deps tools php -r 'echo PHP_MAJOR_VERSION.".".PHP_MINOR_VERSION;')
+          test "$actual_web" = "$PHP_VERSION"
+          test "$actual_tools" = "$PHP_VERSION"
+      - name: Выполнить тесты
+        run: docker compose run --rm -e DB_NAME=kolhoz_test tools vendor/bin/phpunit --fail-on-deprecation --exclude-group snapshot --exclude-group budget --log-junit tests/var/primary.xml
+      - name: Сверить снимки страниц
+        run: sh docker/reset-test.sh && docker compose run --rm -e DB_NAME=kolhoz_test tools vendor/bin/phpunit --fail-on-deprecation --group snapshot
+      - name: Проверить бюджеты запросов
+        run: sh docker/reset-test.sh && docker compose run --rm -e DB_NAME=kolhoz_test tools vendor/bin/phpunit --fail-on-deprecation --group budget
+      - name: Проверить восстановление, сайт и мигрированную схему
+        if: matrix.php == '8.3'
+        run: |
+          sh docker/reset-test.sh
+          make backup-check
+          docker compose up -d web
+          curl --retry 8 --retry-connrefused --retry-delay 1 -fsS -o /dev/null "http://127.0.0.1:$WEB_PORT/"
+          sh docker/smoke.sh
+          docker compose run --rm -e MIGRATED_ECONOMY_TEST=1 tools vendor/bin/phpunit --fail-on-skipped --log-junit tests/var/real.xml --filter 'CronRealSchemaTest|ForumRealSchemaTest|RealMigratedEconomyTest'
+      - name: Проверить числовые миграции отдельно от общей базы
+        if: matrix.php == '8.3'
+        env:
+          COMPOSE_PROJECT_NAME: mobfarm_migration_checks
+          COMPOSE_FILE: tests/docker-compose.numeric.yml
+        run: |
+          trap 'docker compose down -v' EXIT
+          docker compose up -d db
+          docker compose run --rm tools php -r 'require "vendor/autoload.php"; require "tests/bootstrap.php"; HttpTestCase::resetDb();'
+          docker compose run --rm tools vendor/bin/phpunit --fail-on-skipped --log-junit tests/var/numeric.xml --filter 'CollectiveArchiveTest|ExactAmountsMigrationTest|NegativeBalancesMigrationTest|StrictDefaultsMigrationTest'
+      - name: Проверить APCu, файловый кэш и все пропуски основного прогона
+        if: matrix.php == '8.3'
+        run: |
+          sh tests/check-catalog.sh
+          python3 tests/check-skips.py
+      - name: Сохранить PHP E_ALL лог
+        if: always()
+        run: mkdir -p reports && docker compose exec -T web-test cat /var/log/php/error.log > reports/php-error-${{ matrix.php }}.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: php-errors-${{ matrix.php }}
+          path: reports/php-error-${{ matrix.php }}.log
+          if-no-files-found: error
+      - name: Удалить только тестовый compose-проект
+        if: always()
+        run: COMPOSE_FILE="${COMPOSE_FILE}:tests/compose-catalog.yml" docker compose --profile test down -v --remove-orphans
