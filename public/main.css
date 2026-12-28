@@ -1,6 +1,22 @@
 html, div, span, h1, h2, h3, form, p, img, ul, li {padding: 0;margin: 0;}
-body {margin: 0 auto;max-width:480px;color:#FFFFFF;background-color:#303030;padding:0 2px;}
-body, input, textarea {font-family: Verdana, Arial, Tahoma, Sans-Serif;}
+body {
+    margin: 0 auto;
+    max-width: 480px;
+    color: #FFFFFF;
+    background-color: #303030;
+    padding: 0 2px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+body, input, textarea, select, button {font-family: Verdana, Arial, Tahoma, Sans-Serif;}
+input, select, textarea, button {
+    box-sizing: border-box;
+    max-width: 100%;
+    font-size: 1rem;
+}
+input:not([type="checkbox"]):not([type="radio"]):not([type="image"]), select, textarea, button {
+    min-height: 44px;
+}
 table {border: 0;border-collapse: collapse;}
 img {border: 0;vertical-align: middle;max-width:100%;}
 a {color:#CCFFCC;}
@@ -11,6 +27,7 @@ h1 {font-size:1.3em;padding:4px;}
 h2 {font-size:1.1em;padding:4px;}
 h3 {font-size:1.1em;padding:4px 0;}
 li {list-style:none;}
+li:has(> img.portrait) {display:flow-root; padding-block:3px;}
 h1, h2 {background-color:#114411;}
 .block{border:1px solid #242;border-radius:4px;margin:2px 0;background-color:#003300;padding:4px;}
 .content {}
@@ -19,25 +36,25 @@ h1, h2 {background-color:#114411;}
 .pb {padding-bottom:12px;}
 .pbm {padding-bottom:4px;}
 .prm {padding-right:4px;}
-.minor, span.pag {color:#447744;} .pag {color:#99CC99;}
-.major, .feedbackPanelERROR {color: #FF3333;}
+.minor, span.pag, .nickBanned, font[color="#447744" i] {color:#B4D7B3;}
+.pag {color:#99CC99;}
+font[color="red" i], font[color="tomato" i], .major, .feedbackPanelERROR {color:#FF9999;}
+font[color="green" i] {color:#83E68B;}
 .title {color: #FFFF33;}
 .warn {color: #FFFF33;}
 .info, .feedbackPanelINFO {color: #33CC33;}
-.small {font-size:small;}
+.small {font-size:0.875rem;}
 .event {background-color:#114411;}
 .expline {height:6px;background-color:#07701C;background-image:url('images/icons/progress.png');background-repeat:repeat-x;border-radius:4px;}
 .feedback {background-color: #003300;padding:4px;border:1px solid #CCCC00;border-radius:4px;margin:2px 0;}
 .wide {width:90%;}
-.epic {color:#A751ED;}
-.rare {color:#398DFA;}
-.nickBlocked {color:#666666;}
-.nickBanned {color:#447744;}
+.epic {color:#D8A5FF;}
+.rare, .nickAdmin {color:#80BCFF;}
+.nickBlocked {color:#C1C1C1;}
 .nickModerator {color:#30F2A2;}
 .nickSupporter {color:#F9F0f0;}
 .nickPromoter {color:#F9F0f0;}
 /*.nickPartner {color:#F9F0f0;}*/
-.nickDeveloper {color:#BB7000;}
-.nickAdmin {color:#398DFA;}
-img.portrait {float:left;margin-right:2px;margin-bottom:2px;}
-.nobr {white-space:nowrap;}
+.nickDeveloper {color:#F2AE57;}
+img.portrait {float:left;margin-right:7px;margin-bottom:2px;}
+.nobr {display:inline-block;max-width:100%;white-space:normal;}

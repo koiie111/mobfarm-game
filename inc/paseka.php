@@ -108,7 +108,7 @@ header('location:?paseka'); exit;
 
 //=================================================
 while($sql_array = db_fetch_assoc($sql)){
-echo '<li style="color:#447744;">'."\n";
+echo '<li class="minor">'."\n";
 echo '<img width="48" height="48" src="images/hive.png" alt="o" class="portrait"/>'."\n";
 echo '<div><span class="title">'.($sql_array['product']!=1?'Улей</span>':''.(($sql_array['end_time']-($sql_array['acceleration']*21600))>$time?'Идёт сбор мёда</span> (Завершение через '.time_left(($sql_array['end_time']-($sql_array['acceleration']*21600))-$time).')':'Готов к извлечению</span>').'').'</div>'."\n";
 echo '<div>'."\n";

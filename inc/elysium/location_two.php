@@ -123,7 +123,7 @@ $planetExtractionToken=action_token_issue((int)$ku['id'],'elysium_two:extraction
 $planetNewToken=action_token_issue((int)$ku['id'],'elysium_two:new');
 //=================================================
 while($sql_array = db_fetch_assoc($sql)){
-echo '<li style="color:#447744;">'."\n";
+echo '<li class="minor">'."\n";
 echo '<img width="48" height="48" src="images/admm/anakin_starfighter.png" alt="o" class="portrait"/>'."\n";
 echo '<div><span class="title">'.($sql_array['product']!=1?'Автоматическая межпланетная станция</span>':''.(($sql_array['end_time']-($sql_array['acceleration']*$accel))>$time?'Идёт добыча ресурсов</span> <span class="small">(Завершение через '.time_left(($sql_array['end_time']-($sql_array['acceleration']*$accel))-$time).')</span>':'Готов к разгрузке</span>').'').'</div>'."\n";
 echo '<div>'."\n";

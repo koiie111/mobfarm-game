@@ -133,7 +133,7 @@ $vinExtractionToken=action_token_issue((int)$ku['id'],'vin:extraction');
 $vinNewToken=action_token_issue((int)$ku['id'],'vin:new');
 //=================================================
 while($sql_array = db_fetch_assoc($sql)){
-echo '<li style="color:#447744;">'."\n";
+echo '<li class="minor">'."\n";
 echo '<img width="50" height="60" src="images/ferma/vin.png" alt="o" class="portrait"/>'."\n";
 echo '<div><span class="title">'.($sql_array['product']!=1?'</span>':''.(($sql_array['end_time']-($sql_array['acceleration']*$accel))>$time?'Виноград</span> <span class="small">(Урожай созреет через '.time_left(($sql_array['end_time']-($sql_array['acceleration']*$accel))-$time).')</span>':'Виноград созрел</span>').'').'</div>'."\n";
 echo '<div>'."\n";
